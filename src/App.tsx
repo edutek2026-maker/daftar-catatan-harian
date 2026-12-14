@@ -1,4 +1,5 @@
-import { FormEvent, useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import type { FormEvent } from "react";
 
 type Category = "Pribadi" | "Pekerjaan" | "Belajar" | "Rumah" | "Lainnya";
 type Priority = "Rendah" | "Sedang" | "Tinggi";
