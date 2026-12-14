@@ -192,8 +192,8 @@ function App() {
   return (
     <div className="app-shell">
       <header className="topbar">
-        <a className="brand" href="#" aria-label="Catatan Harian, beranda">
-          <span className="brand-mark">✦</span>
+        <a className="brand" href="#" aria-label="Catatan Harian Al-Khairaat, beranda">
+          <img className="brand-logo" src="/logo-alkhairaat.webp" alt="Logo Al-Khairaat" />
           <span>ruang<span className="brand-light">catat</span></span>
         </a>
         <div className="topbar-right">
